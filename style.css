@@ -1,0 +1,58 @@
+body {
+    background: #201043;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 120px 0 120px;
+}
+.navbar .nav-item {
+    color: #ffffff;
+    font-weight: 400;
+    cursor: pointer;
+}
+.zayavi {
+    color: #ffffff;
+}
+.navbar .profile {
+    color: #ffffff;
+    width: 40px;
+    height: 40px;
+    background: url('https://cdn-icons-png.flaticon.com/512/149/149071.png') no-repeat center/cover;
+    border-radius: 50%;
+}
+.container {
+    width: 850px;
+    margin: 40px auto;
+    border-radius: 40px;
+    padding: 40px;
+    box-sizing: border-box;
+    border: 2px solid #b7a4d8;
+    margin-top: 200px;
+}  
+h2 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 24px;
+}
+.requests-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+.requests-table th, .requests-table td {
+    border: 1px solid #b7a4d8;
+    color: #ffffff;
+    padding: 14px 20px;
+    text-align: center;
+}
+.requests-table th {
+    font-weight: 500;
+}
+.requests-table .summary-cell {
+    font-weight: bold;
+    color: #ffffff;
+}
